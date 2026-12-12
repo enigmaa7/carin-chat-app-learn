@@ -1,0 +1,6 @@
+{
+  "name": "Cairn Review",
+  "description": "An editorial research publication and interactive inquiry desk for curious minds exploring recent scientific studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
